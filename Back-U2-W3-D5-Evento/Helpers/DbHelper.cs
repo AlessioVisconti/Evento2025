@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 /*ACCOUNT SUPERADMIN
  id: alessio@gmail.com
  PW: Berlusconi12345!
+per altri account vedere nel db
  */
 namespace Back_U2_W3_D5_Evento.Helpers
 {
