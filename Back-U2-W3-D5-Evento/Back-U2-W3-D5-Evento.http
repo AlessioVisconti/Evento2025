@@ -1,0 +1,6 @@
+@Back_U2_W3_D5_Evento_HostAddress = http://localhost:5149
+
+GET {{Back_U2_W3_D5_Evento_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
